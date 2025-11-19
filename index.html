@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alcancia Digital</title>
+</head>
+<body>
+     <div id="contenedor">
+    <h1> ⋆.˚ Mi alcancia Digital 𐙚</h1>
+    <div id="saldoContenedor">
+        <h2>⛁ Saldo total: $ <span id="saldo">0</span></h2>
+    </div>
+    <div>
+        <h3>Seleccion una cantidad a depositar</h3>
+        <button onclick="depositar(1)">
+        <img src="img/1.jpg" width="40">
+        </button>
+        <button onclick="depositar(2)">
+        <img src="img/2.jpg" width="40">
+        </button>
+        <button onclick="depositar(5)">
+        <img src="img/5.jpg" width="40">
+        </button>
+        <button onclick="depositar(10)">
+        <img src="img/10.jpg" width="40">
+        </button>
+        <button onclick="depositar(20)">
+        <img src="img/20.png" width="100">
+        </button>
+        <button onclick="depositar(50)">
+        <img src="img/50.png" width="100">
+        </button>
+        <button onclick="depositar(100)">
+        <img src="img/100.png" width="100">
+        </button>
+        <button onclick="depositar(200)">
+        <img src="img/200.png" width="100">
+        </button>
+        <button onclick="depositar(500)">
+        <img src="img/500.png" width="100">
+        </button>
+    </div>
+    <div>
+        <h3>Ingrese la cantidad a retirar </h3>
+        <input id="numeroRetiro" type="number">
+        <div>
+            <button id="btnRetirar" >Retirar</button>
+        </div>
+    </div>
+    <div id="historial">
+
+    </div>
+
+
+    <script src="js/miScript.js"></script>
+    </div>
+</body>
+</html>

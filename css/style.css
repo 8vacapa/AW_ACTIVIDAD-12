@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #e6a0a0;
+    display: flex;
+    justify-content: center;
+    padding: 35px;
+}
+
+#contenedor {
+    background: #fff3f3;
+    padding: 30px;
+    width: 420px;
+    border-radius: 18px;
+    border: 1px solid #d9a9a9;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #4a1f1f;
+    font-size: 26px;
+    background: #ffd6d6;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    border: 1px solid #e3b4b4;
+}
+
+h3 {
+    margin-top: 25px;
+    margin-bottom: 10px;
+    color: #5c2d2d;
+}
+
+#saldoContenedor {
+    background: #ffffff;
+    padding: 18px;
+    border-radius: 14px;
+    width: 100%;
+    text-align: center;
+    border: 1px solid #e2b5b5;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+button {
+    padding: 10px 14px;
+    margin: 6px;
+    border: none;
+    background: #ffe6e6;
+    cursor: pointer;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: 0.2s;
+    border: 1px solid #d7a4a4;
+}
+
+button:hover {
+    background: #f7d1d1;
+    transform: scale(1.05); /*efecto para q se vea cutesyy*/
+}
+
+input { /*estilo para los inputs*/
+    padding: 10px;
+    width: 80%;
+    border: 1px solid #c48d8d;
+    border-radius: 8px;
+    background: #fff;
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+#btnRetirar {
+    background: #f9dede;
+    border-radius: 25px;
+    border: 1px solid #e6b8b8;
+    font-weight: bold;
+}
+
+#historial {
+    margin-top: 25px;
+    padding: 15px;
+    background: #ffe0e0;
+    border: 1px solid #e2b5b5;
+    border-radius: 12px;
+    min-height: 90px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
